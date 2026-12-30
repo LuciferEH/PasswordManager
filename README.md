@@ -28,7 +28,7 @@ A simple console-based Password Manager developed in **C** as a Programming Fund
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_LINK
+   git clone https://github.com/LuciferEH/PasswordManager.git
    ```
 
 2. Open the project folder.
